@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    position: relative;
+    background: url(Screenshot\ 2025-11-17\ 215411.png) no-repeat center/cover;
+}
+:root{
+    --x: 50%;
+    --y: 50%;
+}
+
+.box{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    pointer-events: none;
+    z-index: 999;
+    background: radial-gradient( 300px at var(--x) var(--y),transparent,rgba(0, 0, 0, 0.847)
+    );
+    transition: all ease 0.3s;
+}
