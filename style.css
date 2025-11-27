@@ -10,6 +10,7 @@ html , body{
 body{
     position: relative;
     background: url(Screenshot\ 2025-11-17\ 215411.png) no-repeat center/cover;
+    cursor: none;
 }
 :root{
     --x: 50%;
@@ -25,4 +26,10 @@ body{
     background: radial-gradient( 300px at var(--x) var(--y),transparent,rgba(0, 0, 0, 0.847)
     );
     transition: all ease 0.3s;
+}
+img{
+    position: fixed;
+    height: 50px;
+    transform: translate(-50%,-50%);
+ 
 }
